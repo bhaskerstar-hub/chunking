@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Results and generated files
+benchmark_results.json
+chunking_vs_vectorless.png
+
+# Secrets
+.env
+*.env
+
+# PDF (large binary)
+*.pdf
+
+# IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Claude internal files
+.claude/
+CLAUDE.md
