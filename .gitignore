@@ -30,3 +30,7 @@ chunking_vs_vectorless.png
 # Claude internal files
 .claude/
 CLAUDE.md
+
+# Blog posts — kept in Confluence only
+substack_post.md
+linkedin_post.md
